@@ -1,0 +1,5 @@
+Ujjwal Poudel,5120,Teacher
+Sujal Yadav,123,Student
+Oshik Upreti,123,Student
+Aadrit Thapa,123,Student
+Aaryan Shrestha,234,Student

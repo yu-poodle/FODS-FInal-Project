@@ -1,0 +1,3 @@
+Sujal Yadav,Basketball,12
+Oshik Upreti,Piano,11
+Aadrit Thapa,Chess,2

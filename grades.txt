@@ -1,0 +1,5 @@
+Sujal Yadav,99,88,77,66,55
+Aaryan Shrestha,90,80,70,72,66
+Aadrit Thapa,20,22,43,56,87
+Oshik Upreti,30,40,45,50,47
+
